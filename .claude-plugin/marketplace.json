@@ -12,8 +12,8 @@
     {
       "name": "grimoire",
       "source": {
-        "source": "github",
-        "repo": "vedantggwp/grimoire"
+        "source": "url",
+        "url": "https://github.com/vedantggwp/grimoire.git"
       },
       "description": "Knowledge base builder — scouts sources, compiles wiki articles, generates study frontends, serves via MCP",
       "author": {
