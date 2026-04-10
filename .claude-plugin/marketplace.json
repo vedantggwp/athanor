@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "An alchemist's furnace — curated Claude Code plugins for knowledge work",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
