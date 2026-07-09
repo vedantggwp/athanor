@@ -5,17 +5,18 @@
     "email": "138197457+vedantggwp@users.noreply.github.com"
   },
   "metadata": {
-    "description": "An alchemist's furnace — curated Claude Code plugins for knowledge work",
-    "version": "1.0.1"
+    "description": "An alchemist's furnace \u2014 curated Claude Code plugins for knowledge work",
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "grimoire",
       "source": {
-        "source": "url",
-        "url": "https://github.com/vedantggwp/grimoire.git"
+        "source": "github",
+        "repo": "vedantggwp/grimoire",
+        "ref": "v0.4.0"
       },
-      "description": "Knowledge base builder — scouts sources, compiles wiki articles, generates study frontends, serves via MCP",
+      "description": "Knowledge base builder \u2014 scouts sources, compiles wiki articles, generates study frontends, serves via MCP",
       "author": {
         "name": "Ved",
         "email": "138197457+vedantggwp@users.noreply.github.com"
@@ -23,7 +24,14 @@
       "homepage": "https://github.com/vedantggwp/grimoire",
       "repository": "https://github.com/vedantggwp/grimoire",
       "license": "MIT",
-      "keywords": ["wiki", "research", "knowledge-base", "mcp", "study", "papyr"],
+      "keywords": [
+        "wiki",
+        "research",
+        "knowledge-base",
+        "mcp",
+        "study",
+        "papyr"
+      ],
       "category": "research"
     }
   ]
